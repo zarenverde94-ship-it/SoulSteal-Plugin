@@ -10,6 +10,8 @@ jobs:
         with:
           java-version: '21'
           distribution: 'temurin'
+      - name: Fix Repo URL
+        run: sed -i 's|papermc.io|repo.papermc.io/repository/maven-public/|g' pom.xml
       - run: mvn package
       - uses: actions/upload-artifact@v4
         with:
