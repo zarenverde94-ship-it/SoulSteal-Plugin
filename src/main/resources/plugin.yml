@@ -1,0 +1,4 @@
+name: HeadSteal
+version: 1.0
+main: com.yourname.HeadSteal
+api-version: '1.21'
